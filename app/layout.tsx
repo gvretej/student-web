@@ -43,6 +43,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               <a href="/admissions">{lang === 'EN' ? 'Admissions' : 'ಪ್ರವೇಶಗಳು'}</a>
               <a href="/placements">{lang === 'EN' ? 'Placements' : 'ಉದ್ಯೋಗ'}</a>
               <a href="/faculty">{lang === 'EN' ? 'Faculty' : 'ಬೋಧಕರು'}</a>
+              <a href="/facilities">{lang === 'EN' ? 'Facilities' : 'ಸೌಲಭ್ಯಗಳು'}</a>
               <a href="/gallery">{lang === 'EN' ? 'Gallery' : 'ಗ್ಯಾಲರಿ'}</a>
               <a href="/contact">{lang === 'EN' ? 'Contact' : 'ಸಂಪರ್ಕ'}</a>
             </div>
@@ -89,8 +90,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               <div>
                 <h4 style={{ color: 'var(--primary)', marginBottom: '16px', fontSize: '0.9rem', textTransform: 'uppercase', letterSpacing: '1px' }}>{lang === 'EN' ? 'Academics' : 'ಶೈಕ್ಷಣಿಕ'}</h4>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
-                  <a href="/admissions" style={{ color: 'var(--text-muted)', fontSize: '0.9rem' }}>{lang === 'EN' ? 'Admissions' : 'ಪ್ರವೇಶಗಳು'}</a>
-                  <a href="/faculty" style={{ color: 'var(--text-muted)', fontSize: '0.9rem' }}>{lang === 'EN' ? 'Faculty' : 'ಬೋಧಕರು'}</a>
+                   <a href="/admissions" style={{ color: 'var(--text-muted)', fontSize: '0.9rem' }}>{lang === 'EN' ? 'Admissions' : 'ಪ್ರವೇಶಗಳು'}</a>
+                   <a href="/facilities" style={{ color: 'var(--text-muted)', fontSize: '0.9rem' }}>{lang === 'EN' ? 'Facilities' : 'ಸೌಲಭ್ಯಗಳು'}</a>
+                   <a href="/faculty" style={{ color: 'var(--text-muted)', fontSize: '0.9rem' }}>{lang === 'EN' ? 'Faculty' : 'ಬೋಧಕರು'}</a>
                   <a href="/resources" style={{ color: 'var(--text-muted)', fontSize: '0.9rem' }}>{lang === 'EN' ? 'Resources' : 'ಸಂಪನ್ಮೂಲಗಳು'}</a>
                 </div>
               </div>
