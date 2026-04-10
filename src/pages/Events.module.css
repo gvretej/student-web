@@ -1,0 +1,129 @@
+.header {
+  margin-bottom: 40px;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 8px;
+}
+
+.header p {
+  color: var(--text-secondary);
+}
+
+.filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.filterBtn {
+  padding: 8px 16px;
+  border-radius: var(--border-radius-pill);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  transition: all var(--transition-fast);
+}
+
+.filterBtn:hover, .filterBtn.active {
+  background: var(--accent-secondary);
+  color: white;
+  border-color: var(--accent-secondary);
+  box-shadow: var(--shadow-glow-purple);
+}
+
+.eventsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+.eventCard {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+}
+
+.eventImagePlaceholder {
+  height: 160px;
+  background: linear-gradient(135deg, rgba(255,255,255,0.02), rgba(255,255,255,0.05));
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-tertiary);
+}
+
+.dateBadge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: rgba(10, 10, 15, 0.8);
+  backdrop-filter: blur(8px);
+  padding: 8px;
+  border-radius: var(--border-radius-sm);
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  min-width: 50px;
+}
+
+.dateBadge .day {
+  font-weight: 800;
+  font-size: 1.2rem;
+  color: var(--accent-primary);
+  line-height: 1;
+}
+
+.dateBadge .month {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+}
+
+.eventContent {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.tag {
+  align-self: flex-start;
+  padding: 4px 10px;
+  border-radius: var(--border-radius-pill);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.tag.academic { background: rgba(0, 240, 255, 0.1); color: var(--accent-primary); }
+.tag.social { background: rgba(255, 0, 85, 0.1); color: var(--accent-tertiary); }
+.tag.career { background: rgba(0, 230, 118, 0.1); color: var(--success); }
+.tag.sports { background: rgba(255, 234, 0, 0.1); color: var(--warning); }
+
+.eventTitle {
+  font-size: 1.2rem;
+  color: var(--text-primary);
+  line-height: 1.4;
+}
+
+.eventDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.detailRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
