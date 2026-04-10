@@ -1,48 +1,22 @@
 # Dependencies
 node_modules
-.pnp
-.pnp.js
-
-# Testing
-coverage
-
-# Next.js
-.next/
-out/
-
-# Production
+.next
+out
 build
 dist
 
+# Environment
+.env
+.env*.local
+
+# Prisma
+/prisma/dev.db
+/prisma/dev.db-journal
+
 # Misc
 .DS_Store
-*.pem
-
-# Debug
+*.log
 npm-debug.log*
 yarn-debug.log*
-yarn-error.log*
-
-# Local env files
-.env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
-
-# Vercel
+pnpm-debug.log*
 .vercel
-
-# TypeScript
-*.tsbuildinfo
-next-env.d.ts
-
-# Prisma / Databases
-prisma/*.db-journal
-# dev.db is kept for the demo as requested in prior steps, 
-# but usually it would be ignored in production.
-
-# Specific to this project
-backend/node_modules
-cbit-campus/node_modules
-cbit-campus/.next
