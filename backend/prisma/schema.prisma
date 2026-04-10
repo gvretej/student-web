@@ -1,0 +1,103 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+model User {
+  id        String   @id @default(uuid())
+  name      String
+  email     String   @unique
+  password  String
+  role      String   @default("STUDENT")
+  department String?
+  createdAt DateTime @default(now())
+}
+
+model Inquiry {
+  id        String   @id @default(uuid())
+  name      String
+  email     String
+  phone     String?
+  program   String?
+  message   String
+  status    String   @default("PENDING")
+  createdAt DateTime @default(now())
+}
+
+model Application {
+  id            String   @id @default(uuid())
+  fullName      String
+  email         String
+  phone         String
+  dob           String?
+  gender        String?
+  address       String?
+  tenthMarks    String?
+  twelfthMarks  String?
+  cetRank       String?
+  department    String
+  documentName  String?
+  status        String   @default("SUBMITTED")
+  createdAt     DateTime @default(now())
+}
+
+model Faculty {
+  id             String  @id @default(uuid())
+  name           String
+  designation    String
+  department     String
+  email          String?
+  specialization String?
+  imageUrl       String?
+}
+
+model Event {
+  id          String   @id @default(uuid())
+  title       String
+  description String
+  date        String
+  category    String?
+  department  String?
+  createdAt   DateTime @default(now())
+}
+
+model Notice {
+  id        String   @id @default(uuid())
+  title     String
+  content   String
+  priority  String   @default("NORMAL")
+  createdAt DateTime @default(now())
+}
+
+model Attendance {
+  id        String @id @default(uuid())
+  studentId String
+  subject   String
+  total     Int
+  present   Int
+}
+
+model Research {
+  id          String @id @default(uuid())
+  title       String
+  authors     String
+  journal     String
+  year        String
+  department  String
+  abstract    String?
+  doi         String?
+}
+
+model FeePayment {
+  id        String   @id @default(uuid())
+  studentId String
+  amount    Int
+  semester  String
+  status    String   @default("PAID")
+  method    String   @default("ONLINE")
+  createdAt DateTime @default(now())
+}
