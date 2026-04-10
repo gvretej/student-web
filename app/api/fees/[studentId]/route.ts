@@ -1,12 +1,12 @@
 import { NextResponse } from 'next/server';
-import prisma from '../../../../lib/prisma';
+import prisma from '@/lib/prisma';
 
 export async function GET(
   request: Request,
-  { params }: { params: { studentId: string } }
+  { params }: { params: Promise<{ studentId: string }> }
 ) {
   try {
-    const studentId = params.studentId;
+    const { studentId } = await params;
     const history = await prisma.feePayment.findMany({ 
       where: { studentId }, 
       orderBy: { createdAt: 'desc' } 
